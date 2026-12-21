@@ -1,0 +1,8 @@
+{
+  "name": "otp2fa",
+  "identifier": "com.upx8.otp2fa",
+  "version": "0.1.0",
+  "out": "build",
+  "ios": { "minimumSystemVersion": "17.0" },
+  "android": { "minSdk": 26 }
+}
